@@ -7,18 +7,23 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <title>jantagames — Lucas Janta, indie game developer</title>
-<meta name="description" content="jantagames is the indie studio of Lucas Janta, a game developer making small, juicy games in Godot and Unity.">
+<meta name="description" content="jantagames is the indie studio of Lucas Janta, a game developer who loves experimenting: jams, new genres, new engines.">
 <link rel="icon" href="assets/logo.png">
 <link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 <header class="topbar"><div class="wrap">
   <a class="brand" href=""><img src="assets/logo.png" alt=""><span>JANTA<b>GAMES</b></span></a>
   <ul class="tabs">
-    <li><a href="#games" aria-current="page">Games</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="privacy/">Privacy</a></li>
+    <li><a href="#games" aria-current="page" data-i18n="tabGames">Games</a></li>
+    <li><a href="#about" data-i18n="tabAbout">About</a></li>
+    <li><a href="privacy/" data-i18n="tabPrivacy">Privacy</a></li>
   </ul>
+  <div class="lang" role="group" aria-label="Language / Idioma">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+  </div>
 </div></header>
 <main class="wrap">
   <h1 class="sr-only">jantagames: indie game studio of Lucas Janta</h1>
@@ -26,22 +31,22 @@
 
   <section id="about" class="bio">
     <article class="card">
-      <p class="eyebrow">About the kitchen</p>
-      <p>Hi, I'm Lucas. I cook small, juicy games: arcade, roguelites and jam experiments. 3+ years shipping gameplay for clients in 15 countries.</p>
+      <p class="eyebrow" data-i18n="aboutTitle">About the chef</p>
+      <p data-i18n="aboutText">Hi, I'm Lucas, an indie game developer. I love experimenting: jams, new genres, new engines. 3+ years shipping games for clients in 15+ countries.</p>
       <ul class="chips"><li>Godot</li><li>Unity</li><li>Aseprite</li></ul>
     </article>
     <article class="card">
-      <p class="eyebrow yellow">Now cooking · 3 on the stove</p>
-      <ul class="stove">
-        <li class="k-tri"><i class="sym"></i><b>Adepto</b><span>Elemental roguelite · v1.0 in December</span></li>
-        <li class="k-square"><i class="sym"></i><b>Metro Madness</b><span>Vertical slice · early 2027</span></li>
-        <li class="k-cross"><i class="sym"></i><b>Next Unity game</b><span>Learning Unity · picking it in December</span></li>
+      <p class="eyebrow yellow" data-i18n="cookingTitle">Now cooking</p>
+      <ul class="stove" id="stove">
+        <li class="k-circle"><i class="sym"></i><b>Adepto</b><span>Elemental roguelite · first playable run</span><em class="bar"><i style="width:29%"></i></em></li>
+        <li class="k-square"><i class="sym"></i><b>Metro Madness</b><span>Working toward a vertical slice</span><em class="bar"><i style="width:20%"></i></em></li>
+        <li class="k-cross"><i class="sym"></i><b>Next Unity game</b><span>Learning Unity · picking the next game</span><em class="bar"><i style="width:20%"></i></em></li>
       </ul>
     </article>
     <article class="card hire">
-      <p class="eyebrow yellow">Open for work</p>
-      <p class="big">Need a game dev?</p>
-      <a class="btn" href="https://www.fiverr.com/lucasjanta">Hire me on Fiverr</a>
+      <p class="eyebrow yellow" data-i18n="hireTitle">Open for work</p>
+      <p class="big" data-i18n="hireText">Need a game dev?</p>
+      <a class="btn" href="https://www.fiverr.com/lucasjanta" data-i18n="hireBtn">Hire me on Fiverr</a>
       <nav class="socials" aria-label="Social links">
         <a href="https://www.linkedin.com/in/lucasjanta/" aria-label="LinkedIn">in</a>
         <a href="https://github.com/lucasjanta" aria-label="GitHub">GH</a>
@@ -52,30 +57,30 @@
   </section>
 
   <section id="games">
-    <h2 class="title k-tri"><i class="sym"></i>On the menu <small>Chef's pick</small></h2>
+    <h2 class="title k-tri"><i class="sym"></i><span data-i18n="menuTitle">On the menu</span> <small data-i18n="chefsPick">Chef's pick</small></h2>
     <article class="feature">
       <a class="cover" href="https://jantagames.itch.io/draw-the-odds"><img src="https://img.itch.zone/aW1nLzMyNDE5MDk2LnBuZw==/315x250%23c/%2Fa7qT0.png" alt="Draw the Odds cover" width="315" height="250"><span class="badge">#52 of ~900 · Unity Jam</span></a>
       <div class="info">
         <h3>Draw the Odds</h3>
-        <p>A card-throwing platformer where every boss hides a secret number. Find it and take them down. Made in Unity in 7 days for the Official 2026 Unity Game Jam.</p>
+        <p data-i18n="dtoText">A card-throwing platformer where every boss hides a secret number. Find it and take them down. Made in Unity in 7 days for the Official 2026 Unity Game Jam.</p>
         <ul class="chips"><li>Unity</li><li>Jam</li><li>Web</li></ul>
-        <a class="btn" href="https://jantagames.itch.io/draw-the-odds">Play in browser</a>
+        <a class="btn" href="https://jantagames.itch.io/draw-the-odds" data-i18n="playBtn">Play in browser</a>
       </div>
     </article>
 
-    <h2 class="title k-circle"><i class="sym"></i>All dishes</h2>
+    <h2 class="title k-circle"><i class="sym"></i><span data-i18n="dishesTitle">All dishes</span></h2>
     <div class="grid">
-      <a class="dish k-tri" href="https://jantagames.itch.io/alien-bounce"><img src="https://img.itch.zone/aW1nLzMyMDA1NzIzLnBuZw==/315x250%23c/5e718V.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i>Platformer · solo</small><h3>Alien Bounce</h3><p>Stomp aliens, flip mid-air, stick the landing. 2nd place (popular vote) at Micro Jam 050.</p></a>
-      <a class="dish k-circle" href="https://knowdawg.itch.io/dice-hiest"><img src="https://img.itch.zone/aW1nLzI2MjcyODk5LnBuZw==/315x250%23c/fD66bW.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i>Action · gameplay code</small><h3>Dice Heist</h3><p>Heist where every action rolls a die. Player controller and interactions.</p></a>
-      <a class="dish k-square" href="https://jantagames.itch.io/heal-brew"><img src="https://img.itch.zone/aW1nLzI2Nzg2OTQzLnBuZw==/315x250%23c/2myC3T.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i>Jam · solo</small><h3>Heal Brew</h3><p>Cozy potion-brewing jam game: gather, brew, heal. Solo code and pixel art.</p></a>
-      <a class="dish k-square" href="https://jantagames.itch.io/peace-offering"><img src="https://img.itch.zone/aW1nLzI0NDkzNTA2LnBuZw==/315x250%23c/0aHhxJ.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i>B1T Jam 3 · code</small><h3>Peace Offering</h3><p>Drag-and-drop snack panic for a moody pillow-fort creature.</p></a>
-      <a class="dish k-cross" href="https://jantagames.itch.io/outfit-castle"><img src="https://img.itch.zone/aW1nLzMyMDczNjc4LnBuZw==/315x250%23c/c0dM6w.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i>System</small><h3>Outfit Castle</h3><p>Wardrobe character-customization system with hand-drawn pixel outfits.</p></a>
-      <a class="dish k-cross" href="https://jantagames.itch.io/basic-moving-character-for-godot"><img src="https://img.itch.zone/aW1nLzIwMDIwNTEwLnBuZw==/315x250%23c/s9NIUn.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i>Free tool · Godot</small><h3>Basic Moving Character</h3><p>2D platformer character with a clean, extendable state machine.</p></a>
+      <a class="dish k-tri" href="https://jantagames.itch.io/alien-bounce"><img src="https://img.itch.zone/aW1nLzMyMDA1NzIzLnBuZw==/315x250%23c/5e718V.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i><span data-i18n="abRole">Platformer · solo</span></small><h3>Alien Bounce</h3><p data-i18n="abText">Stomp aliens, flip mid-air, stick the landing. 2nd place (popular vote) at Micro Jam 050.</p></a>
+      <a class="dish k-circle" href="https://knowdawg.itch.io/dice-hiest"><img src="https://img.itch.zone/aW1nLzI2MjcyODk5LnBuZw==/315x250%23c/fD66bW.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i><span data-i18n="dhRole">Action · gameplay code</span></small><h3>Dice Heist</h3><p data-i18n="dhText">Heist where every action rolls a die. Player controller and interactions.</p></a>
+      <a class="dish k-square" href="https://jantagames.itch.io/heal-brew"><img src="https://img.itch.zone/aW1nLzI2Nzg2OTQzLnBuZw==/315x250%23c/2myC3T.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i><span data-i18n="hbRole">Jam · solo</span></small><h3>Heal Brew</h3><p data-i18n="hbText">Cozy potion-brewing jam game: gather, brew, heal. Solo code and pixel art.</p></a>
+      <a class="dish k-square" href="https://jantagames.itch.io/peace-offering"><img src="https://img.itch.zone/aW1nLzI0NDkzNTA2LnBuZw==/315x250%23c/0aHhxJ.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i><span data-i18n="poRole">B1T Jam 3 · code</span></small><h3>Peace Offering</h3><p data-i18n="poText">Drag-and-drop snack panic for a moody pillow-fort creature.</p></a>
+      <a class="dish k-cross" href="https://jantagames.itch.io/outfit-castle"><img src="https://img.itch.zone/aW1nLzMyMDczNjc4LnBuZw==/315x250%23c/c0dM6w.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i><span data-i18n="ocRole">System</span></small><h3>Outfit Castle</h3><p data-i18n="ocText">Wardrobe character-customization system with hand-drawn pixel outfits.</p></a>
+      <a class="dish k-cross" href="https://jantagames.itch.io/basic-moving-character-for-godot"><img src="https://img.itch.zone/aW1nLzIwMDIwNTEwLnBuZw==/315x250%23c/s9NIUn.png" alt="" width="315" height="250" loading="lazy"><small><i class="sym"></i><span data-i18n="bmRole">Free tool · Godot</span></small><h3>Basic Moving Character</h3><p data-i18n="bmText">2D platformer character with a clean, extendable state machine.</p></a>
     </div>
   </section>
 </main>
 <footer>
   <a href="https://jantagames.itch.io">itch.io</a>·<a href="https://www.linkedin.com/in/lucasjanta/">LinkedIn</a>·<a href="https://github.com/lucasjanta">GitHub</a>·<a href="https://www.fiverr.com/lucasjanta">Fiverr</a>·<a href="https://x.com/jantagames">X</a>·<a href="mailto:lucasjof29@gmail.com">E-mail</a>
-  <p>© 2026 jantagames · Lucas Janta · <a href="privacy/">Privacy policies</a></p>
+  <p>© 2026 jantagames · Lucas Janta · <a href="privacy/" data-i18n="footerPrivacy">Privacy policies</a></p>
 </footer>
 </body></html>
